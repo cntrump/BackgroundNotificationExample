@@ -8,4 +8,4 @@ Add background notifications to your app by using the UserNotifications framewor
 
 ## Configure the Sample Code Project
 
-Before you run the sample code project in Xcode, set up a remote notification server to send pushes. See [Setting Up a Remote Notification Server](https://developer.apple.com/documentation/usernotifications/setting_up_a_remote_notification_server).
+Before you run the sample code project in Xcode, set up a remote notification server to send pushes. See [Setting Up a Remote Notification Server](https://developer.apple.com/documentation/usernotifications/setting-up-a-remote-notification-server).

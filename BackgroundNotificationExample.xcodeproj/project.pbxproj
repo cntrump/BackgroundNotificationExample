@@ -47,7 +47,7 @@
 				B04237C7974AFC0726CE0E92 /* LICENSE.txt */,
 			);
 			name = LICENSE;
-			path = LICENSE;
+			path = .;
 			sourceTree = "<group>";
 		};
 		22E8DD9D246C78760042352A = {
